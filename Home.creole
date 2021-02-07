@@ -11,7 +11,7 @@
 
 
 Questions for play testers:
-* After playing the game, s the level of the game too easy or too hard? 
+* After playing the game, is the level of the game too easy or too hard? 
 * Is the duration of the game too short or too long?
 * Was it an enjoyable game? If not, how can it be more enjoyable?
 * Does the camera follow the player smoothly?
