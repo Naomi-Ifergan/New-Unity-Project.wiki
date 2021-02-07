@@ -1,12 +1,6 @@
 
-Naomi Ifergan 
-Cart 315 -A
-Feb 8th 2021
-
                                                             Prototype 1 Design Journal:
                                                                     “The Maze”
-
-
 	
      For my first prototype I created a game titled “The Maze” where the player must try to find the exit point. Once the player reaches the end of the maze, he or she will receive a prize. So far within the maze, I created uncanny obstacles which I call “fireballs” to alarm the player to not enter certain areas. 
      If I am to choose this game for my final project, ideally I would like to add some effect and kill the player if he or she touches the fireballs while trying to escape the maze. I would also like to add some hidden gems throughout the maze that the player must find in order to leave the maze. If he or she does not find all 4 gems by the time he or she gets to the end of the maze, they are stuck inside until all the gems are found.
