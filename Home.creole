@@ -9,6 +9,10 @@
 
    Keeping in mind that this is a prototype, many things are still not working as they should. For instance, when the player moves left or right, his size changes for some odd reason. Also I will make the walls bigger so that the player can not see what’s ahead, making his task more challenging. The overall aesthetic will be completely different and will definitely be more alive than it is right now. 
 
+Design questions?
+* Is there a goal for this game?
+* What are the results you want out of this project? 
+* Who is the target audience? 
 
 Questions for play testers:
 * After playing the game, is the level of the game too easy or too hard? 
